@@ -1,3 +1,12 @@
+> **This plugin has moved.** It now lives in [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/paper-similarity-graph), together with my other plugins. This repo is archived and gets no more updates.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install paper-similarity-graph@k2young      # or all@k2young for every plugin
+> ```
+>
+> Installed from here before? Remove the old copy first so the skill isn't loaded twice: `claude plugin uninstall paper-similarity-graph@paper-similarity-graph` and `claude plugin marketplace remove paper-similarity-graph`.
+
 # paper-similarity-graph: step-by-step guide
 
 This guide takes you from nothing to your first similarity map. Each step says what to run

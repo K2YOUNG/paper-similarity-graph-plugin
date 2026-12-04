@@ -1,3 +1,12 @@
+> **이 플러그인은 이사했습니다.** 이제 [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/paper-similarity-graph)에 다른 플러그인들과 함께 있습니다. 이 저장소는 보관(archive)되었고 더 이상 업데이트되지 않습니다.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install paper-similarity-graph@k2young      # 전부 설치하려면 all@k2young
+> ```
+>
+> 여기서 설치한 적이 있다면 먼저 예전 것을 지우세요(스킬이 두 번 로드되지 않도록): `claude plugin uninstall paper-similarity-graph@paper-similarity-graph`, `claude plugin marketplace remove paper-similarity-graph`.
+
 # paper-similarity-graph 단계별 안내
 
 설치부터 첫 논문 지도를 만들기까지 순서대로 정리한 안내입니다. 단계마다 실행할 명령과 확인할 결과를 적었습니다. 이 안내를 대신 따라 하는 코딩 에이전트는 명령을 직접 실행하되, **(직접)** 표시가 있는 단계에서는 멈추고 사람에게 넘기세요.
